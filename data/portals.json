@@ -41,7 +41,7 @@
         "date": "2026-11",
         "title": "Student Registration, Invoices & Semester Rollover",
         "source": "Science Bees Web · Public Enrollment & Academic Catalog",
-        "image": "assets/portals/science-bees/02-2026-11-registration.jpg",
+        "image": "assets/portals/science-bees/02-2026-11-registration.GIF",
         "story": "Built the public High School and University enrollment engine with automated PDF invoice generation, S1/S2/Full-Year module lifecycle tracking, and tokenized renewal links so returning university students seamlessly continue full-year modules."
       },
       {
@@ -207,7 +207,7 @@
     "title": "UIHD Branding",
     "subtitle": "Head of Marketing & Branding — Campaigns & Identity",
     "organization": "UIHD",
-    "role": "Head of Marketing & Branding",
+    "role": "Marketing & Branding Assistant",
     "period": "2026",
     "location": "Johannesburg, South Africa",
     "cover": "assets/portals/uihd-branding/cover.jpg",
@@ -233,14 +233,7 @@
         "title": "Brand Identity & Visual Positioning",
         "source": "UIHD · Brand Guidelines & Creative Assets",
         "image": "assets/portals/uihd-branding/01-2026-03-brand-system.jpg",
-        "story": "Standardized visual identity, typography, and digital templates so every external announcement maintained crisp brand consistency."
-      },
-      {
-        "date": "2026-06",
-        "title": "Digital Campaign Rollout & Performance Review",
-        "source": "UIHD · Social & Digital Campaign Archive",
-        "image": "assets/portals/uihd-branding/02-2026-06-campaign-rollout.jpg",
-        "story": "Managed campaign scheduling, creative asset delivery, and post-campaign analytics to sharpen targeting on subsequent pushes."
+        "story": "We visit schools to teach the fundamentals of setting goals and taking action toward achieving them, while providing career guidance and practical support to help learners kick-start their careers."
       }
     ]
   },
@@ -286,7 +279,15 @@
         "source": "Aesthetic Dosage · Give to the man that shaped you",
         "image": "assets/portals/aesthetic-dosage/02-2026-04-project-delivery.jpg",
         "story": "AD ran a promo to for fathers day, so that all the loving and caring fathers can ge what they deserve at an affordable price."
-      }    
+      },
+      {
+        "date": "2026-06",
+        "title": "Winter Beanie Drop Creative",
+        "source": "Aesthetic Dosage · Instagram Campaign",
+        "image": "assets/portals/aesthetic-dosage/02-2026-05-winter-drop.jpg",
+        "story": "Planned promotional visuals and order call-to-action assets for the winter knitwear release."
+      }
+          
     ]
   },
   "uj-academics": {
@@ -326,20 +327,6 @@
         "source": "Johannesburg Developer Community · Cloud & Engineering Events",
         "image": "assets/portals/uj-academics/01-2025-08-tech-conferences.jpg",
         "story": "Attended AWS Summit Johannesburg and DevFest Johannesburg to engage with cloud architecture, modern web tooling, and local engineering communities."
-      },
-      {
-        "date": "2026-03",
-        "title": "ACSSE Tutor Lab & UJ Community Engagement",
-        "source": "University of Johannesburg · ACSSE & Volunteer Programme",
-        "image": "assets/portals/uj-academics/02-2026-03-acsse-tutoring.jpg",
-        "story": "Guided first-year students through programming fundamentals, marked IFM1 practicals, and participated in the UJ Community Engagement Volunteer Programme and Arts Academy Music Group."
-      },
-      {
-        "date": "2026-06",
-        "title": "ITWeb Security Summit Hackathon",
-        "source": "ITWeb Security Summit · Johannesburg",
-        "image": "assets/portals/uj-academics/03-2026-06-itweb-hackathon.jpg",
-        "story": "Competed in the ITWeb Security Summit Hackathon, sharpening practical application security and defensive engineering habits later applied to Science Bees."
       }
     ]
   }
