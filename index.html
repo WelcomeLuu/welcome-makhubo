@@ -697,7 +697,7 @@
                         <span class="text-[11px] font-mono uppercase tracking-[0.18em] text-neutral-500">Say Hello</span>
                     </div>
 
-                    <form id="contactForm" action="https://formsubmit.co/welcomemakhubo10@gmail.com" method="POST" class="space-y-5">
+                    <form id="contactForm" action="https://formsubmit.co/ajax/welcomemakhubo10@gmail.com" method="POST" class="space-y-5">
                         <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
                         <input type="hidden" name="_subject" value="Portfolio Inquiry — Welcome Makhubo">
                         <input type="hidden" name="_template" value="table">
@@ -1350,8 +1350,7 @@
             event.preventDefault();
 
             const formData = new FormData(contactForm);
-            const honeypot = String(formData.get('_honey') || '').trim();
-            if (honeypot) {
+            if (String(formData.get('_honey') || '').trim()) {
                 showFormStatus('success', 'Thank you — your message has been received.');
                 contactForm.reset();
                 return;
@@ -1368,7 +1367,7 @@
 
             if (window.location.protocol === 'file:') {
                 updateMailtoFallback(name, email, message);
-                showFormStatus('warning', 'Forms require a live web URL (https://) to send via FormSubmit. Push to GitHub Pages first, or use the email app link below.');
+                showFormStatus('warning', 'Forms require a live https:// URL to send via FormSubmit. Push to GitHub Pages first, or use the email app link below.');
                 return;
             }
 
@@ -1378,43 +1377,53 @@
             formStatus.classList.add('hidden');
 
             try {
+                const payload = new URLSearchParams({
+                    name,
+                    email,
+                    message,
+                    _subject: `Portfolio Inquiry from ${name}`,
+                    _template: 'table',
+                    _captcha: 'false'
+                });
+
                 const response = await fetch('https://formsubmit.co/ajax/welcomemakhubo10@gmail.com', {
                     method: 'POST',
                     headers: {
-                        'Content-Type': 'application/json',
+                        'Content-Type': 'application/x-www-form-urlencoded',
                         'Accept': 'application/json'
                     },
-                    body: JSON.stringify({
-                        name,
-                        email,
-                        message,
-                        _subject: `Portfolio Inquiry from ${name}`,
-                        _template: 'table',
-                        _captcha: 'false'
-                    })
+                    body: payload.toString()
                 });
 
-                const result = await response.json().catch(() => ({}));
+                const rawText = await response.text();
+                let result = {};
+                try {
+                    result = JSON.parse(rawText);
+                } catch {
+                    result = { message: rawText };
+                }
+
                 const isSuccess = response.ok && (result.success === true || result.success === 'true');
+                const combinedMsg = String(result.message || rawText || '');
 
                 if (isSuccess) {
                     showFormStatus('success', 'Message sent successfully! Thank you for reaching out — I will respond shortly.');
                     contactForm.reset();
-                } else if (String(result.message || '').toLowerCase().includes('activation')) {
+                } else if (/activat/i.test(combinedMsg)) {
                     updateMailtoFallback(name, email, message);
-                    showFormStatus('warning', 'One-time setup needed: FormSubmit has sent an activation link to welcomemakhubo10@gmail.com. Click "Activate Form" in that email (check Spam/Promotions) and future submissions will deliver automatically.');
+                    showFormStatus('warning', 'FormSubmit activation required: check welcomemakhubo10@gmail.com (including Spam/Promotions) for the FormSubmit activation email and click "Activate Form", then submit again.');
                 } else {
                     updateMailtoFallback(name, email, message);
-                    showFormStatus('error', result.message || 'Could not send via the web form right now. Use the pre-filled email button below.');
+                    showFormStatus('error', combinedMsg || 'Form submission failed online. Use the pre-filled email app link below.');
                 }
             } catch {
                 updateMailtoFallback(name, email, message);
-                showFormStatus('error', 'Network or ad-blocker prevented sending. Click "Open in Email App instead" below to send your message directly.');
+                showFormStatus('error', 'Request blocked or network error occurred. Click "Open in Email App instead" below to send directly.');
             } finally {
                 contactSubmitBtn.disabled = false;
                 contactSubmitBtn.textContent = 'Send Message';
             }
         });
-    </script>
+        </script>
 </body>
 </html>
