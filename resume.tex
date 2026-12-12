@@ -1,75 +1,67 @@
-\documentclass[11pt,a4paper,sans]{moderncv}
+\documentclass[10pt,a4paper,sans]{moderncv}
 
-% ModernCV themes
 \moderncvstyle{classic}
 \moderncvcolor{blue}
 
-% Character encoding
-\usepackage[utf8]{inputenc}
-
-% Adjust the page margins for One Page Layout
-\usepackage[scale=0.90, top=1.0cm, bottom=1.0cm]{geometry}
+\usepackage[scale=0.88, top=1.2cm, bottom=1.2cm]{geometry}
 \recomputelengths
 
-% Personal data
-% UPDATED: Name is now a hyperlink to the personal website
-\name{\href{https://welcome-makhubo.netlify.app}{Welcome}}{\href{https://welcome-makhubo.netlify.app}{Makhubo}}
-\title{Final Year Student}
+\name{\href{https://welcomeluu.github.io/welcome-makhubo/}{Welcome}}{\href{https://welcomeluu.github.io/welcome-makhubo/}{Makhubo}}
+\title{Operations Manager \& Software Engineer}
 \address{7560 Bishop Street, Emaphupheni 1519}{South Africa}{}
 \phone[mobile]{(+27)~78~365~0544}
 \email{welcomemakhubo10@gmail.com}
-% Hyperlinks for social profiles (Username only)
 \social[github]{WelcomeLuu}
 \social[linkedin]{welcome-makhubo-894534202}
 
-%----------------------------------------------------------------------------------
-%            CONTENT
-%----------------------------------------------------------------------------------
 \begin{document}
 \makecvtitle
-\vspace*{-10mm} % Tighten space after header
+\vspace*{-8mm}
 
 \section{Summary Profile}
-\cvitem{}{Final Year Computer Science student specializing in Full-Stack Development and Business Analysis. Combines 3+ years of academic coding experience with strong leadership and stakeholder management skills. Highly self-motivated and committed to continuous upskilling through ongoing self-initiated projects.}
+\cvitem{}{BSc Computer Science \& Informatics student at the University of Johannesburg (specializing in Information Systems and Business Analysis) and Operations Manager at Khula Makhubo \& Sons t/a Science Bees. Combines full-stack software engineering (.NET 10, React, PostgreSQL/Supabase, SQL Server, Docker) with application security, operations governance, and stakeholder management.}
 
 \section{Education}
-\cventry{Feb 2023--Present}{BSc in Computer Science and Informatics}{University of Johannesburg}{}{}{}
+\cventry{Feb 2023--2027}{BSc in Computer Science and Informatics}{University of Johannesburg}{Johannesburg}{}{Specializing in Information Systems and Business Analysis. Core focus: Data Structures, Database Systems, Operating Systems, System Analysis, Project Management, and Abstract Algebra.}
 \cventry{Feb 2018--Nov 2022}{National Senior Certificate}{Amos Maphanga Secondary School}{}{}{}
 
 \section{Skills \& Competencies}
-\cvitem{Languages}{Python, C\#, Java, C++, Visual Basic, SQL}
-\cvitem{Frameworks}{ASP.NET, Django, React, Node.js, Bootstrap}
-\cvitem{Core Skills}{Business Analysis, Stakeholder Management, Agile, Problem-Solving}
-
-\section{Key Projects}
-\cventry{2024}{Student Marketplace Platform}{Self-Initiated Project}{}{}{
-\begin{itemize}
-    \item Designed and developed a web-based marketplace for students using \textbf{ASP.NET}.
-    \item Created a centralized platform allowing students to list, search, and exchange academic resources.
-    \item Focused on backend logic and database integration to ensure reliable transaction handling.
-\end{itemize}}
+\cvitem{Languages}{C\#, Python, Java, JavaScript (ES6+), SQL, Visual Basic, C++, x86 MASM Assembly}
+\cvitem{Frameworks \& Data}{.NET 10, ASP.NET Core, React (Vite / FSD), Node.js, Entity Framework, PostgreSQL / Supabase, MS SQL Server, Docker Compose, Tailwind CSS, LaTeX}
+\cvitem{Security \& Core}{AES-256-GCM, Argon2id, POPIA Compliance, Clean Architecture, Business Analysis, Project Management, Stakeholder Liaison, Google Analytics}
 
 \section{Experience}
-\cventry{Oct 2024--Present}{Student Life Intern (Leadership \& Analysis)}{Richmond Life}{}{}{
+\cventry{2026--Present}{Operations Manager}{Khula Makhubo \& Sons t/a Science Bees}{Johannesburg}{}{
 \begin{itemize}
-    \item \textbf{Stakeholder Management:} Liaison between residence management and the student body.
-    \item \textbf{Event Coordination:} Analyzed student needs to plan 10+ strategic events, balancing academic schedules with social well-being.
-    \item \textbf{Crisis Management:} Mediated conflicts and provided support to residents.
+    \item \textbf{Governance \& Strategy:} Manager for High School and University tutoring divisions, independent contractor governance, and 2027 expansion planning.
+    \item \textbf{Engineering:} Architected and built the multi-portal .NET 10 + React FSD platform with POPIA safeguards and automated billing/scheduling workflows.
 \end{itemize}}
+\cventry{2026}{Informatics Tutor \& Marking Assistant}{University of Johannesburg (ACSSE)}{Johannesburg}{}{Delivered practical programming instruction in Visual Basic, Java, Data Structures, and Algorithms, and served as a marking assistant for module IFM1 in the ACSSE Tutor Lab.}
+\cventry{2026}{Head of Marketing \& Branding}{UIHD}{Johannesburg}{}{Spearheaded brand positioning strategies and managed end-to-end digital marketing campaign lifecycles.}
+\cventry{2026}{Marketing \& Project Management}{Aesthetic Dosage}{Johannesburg}{}{Managed end-to-end project deliverables, aligning creative production timelines with measurable business KPIs.}
+\cventry{Oct 2024--2026}{Student Life Intern (Leadership \& Analysis)}{Richmond Life}{Johannesburg}{}{Served as primary liaison between institutional stakeholders and 500+ student residents; managed residence event budgets and coordinated 10+ social and academic integration events.}
+\cventry{Nov 2022--Mar 2023}{VIP Service Associate}{Catering Boys}{Johannesburg}{}{Delivered high-precision service in VIP environments, ensuring inventory accuracy and customer satisfaction.}
 
-% Compacted entry to save space
-\cventry{Nov 2022--Mar 2023}{Barman}{Catering Boys}{}{}{Provided high-quality service in VIP environments; ensured inventory accuracy and customer satisfaction.}
+\section{Key Projects}
+\cventry{2026}{Science Bees Platform}{Khula Makhubo \& Sons t/a Science Bees}{}{}{
+\begin{itemize}
+    \item Engineered a multi-portal EdTech platform (.NET 10 Clean Architecture, React FSD, PostgreSQL/Supabase) with AES-256-GCM field encryption, Argon2id hashing, and Turnstile + honeypot bot shields.
+    \item Built clash-free Google Meet room pooling, tokenized tutor onboarding, S1/S2/Full-Year semester rollover, and automated financial/payout reporting.
+\end{itemize}}
+\cventry{2025--2026}{AssetPro IT Asset Management Suite}{Team25 / SparkNodes}{}{}{Full-stack desktop and mobile inventory system (React, ASP.NET Core Web API, Dockerized SQL Server 2022) featuring QR code verification, purchase order matching, and incident tracking.}
+\cventry{2024--2025}{inMove Marketplace}{Co-Developed Project}{}{}{Student-to-student marketplace built with Supabase, Node.js, and PostgreSQL using university domain verification to reduce peer-to-peer fraud.}
 
-\section{Certifications}
-\cventry{2025}{Certificate of Completion}{Financial Literacy}{Deloitte}{WorldClass Hub}{}
-\cventry{2025}{Certificate of Completion}{Real-World Readiness}{Deloitte}{WorldClass Hub}{}
-\cventry{2024}{Certificate of Completion}{Introduction to Blockchain, using Django}{UJBlockchain}{}{}
-\cventry{2023}{Certificate of Completion}{Python and Problem-solving}{JBS}{}{Distinction}
+\section{Certifications \& Community}
+\cventry{2026}{Entrepreneurial Skills Part 1}{Deloitte WorldClass Hub}{}{}{}
+\cventry{2026}{Digital Marketing Fundamentals}{Google Digital Garage}{}{}{}
+\cventry{2025}{Financial Literacy \& Real-World Readiness}{Deloitte WorldClass Hub}{}{}{}
+\cventry{2025}{AI Practitioner (AIF-C01) Foundational Modules}{AWS Skill Builder}{}{}{}
+\cventry{2024}{Introduction to Blockchain, using Django}{UJBlockchain}{}{}{}
+\cventry{2023}{Python and Problem-Solving}{JBS}{}{}{Distinction}
+\cvitem{Community}{ITWeb Security Summit Hackathon (2026), DevFest Johannesburg (2025 \& 2026), AWS Summit Johannesburg (2025), UJ Community Engagement Volunteer (2026).}
 
-\section{Languages}
-\cvitem{}{Isizulu (Native), English (Professional), Sepedi (Conversational)}
-
-\section{References}
-\cventry{}{Available on Request}{}{}{}{}
+\section{Languages \& References}
+\cvitem{Languages}{IsiZulu (Native), English (Professional), Sepedi (Conversational)}
+\cvitem{References}{Available on Request}
 
 \end{document}

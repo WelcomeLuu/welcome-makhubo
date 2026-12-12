@@ -35,8 +35,6 @@ Open index.html in your web browser.
 
 Fully responsive design (Mobile & Desktop)
 
-Glassmorphism UI effects
-
 Animated scroll reveals
 
 Interactive navigation
