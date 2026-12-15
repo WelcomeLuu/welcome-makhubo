@@ -41,7 +41,7 @@
         "date": "2026-11",
         "title": "Student Registration, Invoices & Semester Rollover",
         "source": "Science Bees Web · Public Enrollment & Academic Catalog",
-        "image": "assets/portals/science-bees/02-2026-11-registration.GIF",
+        "image": "assets/portals/science-bees/02-2026-11-registration.jpg",
         "story": "Built the public High School and University enrollment engine with automated PDF invoice generation, S1/S2/Full-Year module lifecycle tracking, and tokenized renewal links so returning university students seamlessly continue full-year modules."
       },
       {
@@ -66,6 +66,7 @@
     "period": "2026",
     "location": "Johannesburg, South Africa",
     "cover": "assets/portals/assetpro/cover.jpg",
+    "coverFit": "contain",
     "doorBadgeLeft": "IT Assets",
     "doorBadgeRight": "Docker",
     "doorYear": "2026",
@@ -211,6 +212,7 @@
     "period": "2026",
     "location": "Johannesburg, South Africa",
     "cover": "assets/portals/uihd-branding/cover.jpg",
+    "coverFit": "contain",
     "doorBadgeLeft": "Branding",
     "doorBadgeRight": "Campaigns",
     "doorYear": "2026",
@@ -303,6 +305,7 @@
     "period": "2025 – 2026",
     "location": "Johannesburg, South Africa",
     "cover": "assets/portals/uj-academics/cover.jpg",
+    "coverFit": "contain",
     "doorBadgeLeft": "UJ ACSSE",
     "doorBadgeRight": "Community",
     "doorYear": "2025–26",

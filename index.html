@@ -396,7 +396,7 @@
             </div>
 
             <p class="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-2xl">
-                Hover over any door to swing it open and preview the cover picture, then click the door or <strong class="text-ink dark:text-white">Open History Blog</strong> to enter its full timeline of work photos and where each moment came from.
+                Hover over a door on desktop to preview it. On a phone, tap a door to open it and tap again to enter, or use <strong class="text-ink dark:text-white">Open History Blog</strong> to go straight to its full timeline.
             </p>
 
             <!-- Dynamic Portal Door Grid populated from data/portals.json -->
@@ -584,73 +584,56 @@
                 </p>
             </div>
 
-            <div class="grid md:grid-cols-2 gap-8 py-4 border-y border-hairline dark:border-neutral-800">
-                <div class="space-y-5">
-                    <div>
-                        <div class="flex justify-between text-xs uppercase tracking-[0.16em] mb-2">
-                            <span class="font-medium">Full-Stack Architecture (.NET 10 / React / Node.js)</span>
-                            <span class="font-mono text-tandark dark:text-tan">Core</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:grid-rows-2 gap-4">
+                <article class="sm:col-span-2 lg:row-span-2 min-h-[280px] lg:min-h-[360px] bg-ink dark:bg-[#202522] text-canvas p-6 sm:p-8 flex flex-col justify-between gap-8 border border-ink dark:border-neutral-700">
+                    <div class="flex items-start justify-between gap-4">
+                        <div>
+                            <p class="text-[10px] font-mono uppercase tracking-[0.2em] text-tan">01 / Core Systems</p>
+                            <h3 class="font-display text-2xl sm:text-3xl mt-3">Full-Stack Architecture</h3>
                         </div>
-                        <div class="h-2 bg-hairline dark:bg-neutral-800 w-full">
-                            <div class="h-full bg-tan w-[92%]"></div>
+                        <i class="fas fa-cubes text-tan text-xl mt-1" aria-hidden="true"></i>
+                    </div>
+                    <div class="space-y-4">
+                        <p class="text-sm text-white/70 leading-relaxed">Building end-to-end products across backend services, web interfaces, and system integrations.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 border border-white/20 text-[10px] font-mono">C# · .NET 10 · ASP.NET Core</span>
+                            <span class="px-2.5 py-1 border border-white/20 text-[10px] font-mono">React (Vite / FSD) · JavaScript (ES6+) · Tailwind CSS</span>
+                            <span class="px-2.5 py-1 border border-white/20 text-[10px] font-mono">Python · Java · Node.js</span>
+                            <span class="px-2.5 py-1 border border-white/20 text-[10px] font-mono">Visual Basic · x86 MASM · REST APIs</span>
                         </div>
                     </div>
-                    <div>
-                        <div class="flex justify-between text-xs uppercase tracking-[0.16em] mb-2">
-                            <span class="font-medium">Relational Data &amp; Cloud (PostgreSQL / SQL Server / Docker)</span>
-                            <span class="font-mono text-tandark dark:text-tan">Core</span>
-                        </div>
-                        <div class="h-2 bg-hairline dark:bg-neutral-800 w-full">
-                            <div class="h-full bg-stoneband w-[88%]"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="space-y-5">
-                    <div>
-                        <div class="flex justify-between text-xs uppercase tracking-[0.16em] mb-2">
-                            <span class="font-medium">Application Security &amp; Governance (AES-256-GCM / POPIA)</span>
-                            <span class="font-mono text-tandark dark:text-tan">Strong</span>
-                        </div>
-                        <div class="h-2 bg-hairline dark:bg-neutral-800 w-full">
-                            <div class="h-full bg-tan w-[85%]"></div>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="flex justify-between text-xs uppercase tracking-[0.16em] mb-2">
-                            <span class="font-medium">Operations, Analytics &amp; Typesetting (LaTeX / GA)</span>
-                            <span class="font-mono text-tandark dark:text-tan">Strong</span>
-                        </div>
-                        <div class="h-2 bg-hairline dark:bg-neutral-800 w-full">
-                            <div class="h-full bg-stoneband w-[86%]"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+                </article>
 
-            <div class="grid md:grid-cols-3 gap-5">
-                <div class="bg-stoneband dark:bg-[#2A2F2B] text-white p-7 space-y-4 border-t-2 border-tan/70">
-                    <p class="text-[11px] font-display uppercase tracking-[0.2em] text-tanlight">Backend &amp; Systems</p>
-                    <div class="h-[1px] bg-white/30 w-full"></div>
-                    <p class="text-xs sm:text-sm text-white/90 leading-relaxed font-mono">
-                        C# &middot; .NET 10 &middot; ASP.NET Core &middot; Python &middot; Java &middot; Node.js &middot; Visual Basic &middot; x86 MASM Assembly &middot; REST APIs
-                    </p>
-                </div>
+                <article class="min-h-[210px] bg-surface dark:bg-[#202522] p-6 flex flex-col justify-between gap-6 border border-hairline dark:border-neutral-700">
+                    <div class="flex items-center justify-between gap-3">
+                        <p class="text-[10px] font-mono uppercase tracking-[0.2em] text-tandark dark:text-tan">02 / Data</p>
+                        <i class="fas fa-database text-tandark dark:text-tan" aria-hidden="true"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display text-xl text-ink dark:text-canvas mb-3">Data &amp; Cloud</h3>
+                        <p class="text-xs text-neutral-600 dark:text-neutral-300 leading-relaxed font-mono">PostgreSQL · Supabase · SQL Server · Entity Framework · Docker Compose</p>
+                    </div>
+                </article>
 
-                <div class="bg-stoneband dark:bg-[#2A2F2B] text-white p-7 space-y-4 border-t-2 border-tan/70">
-                    <p class="text-[11px] font-display uppercase tracking-[0.2em] text-tanlight">Data, Cloud &amp; Security</p>
-                    <div class="h-[1px] bg-white/30 w-full"></div>
-                    <p class="text-xs sm:text-sm text-white/90 leading-relaxed font-mono">
-                        PostgreSQL &middot; Supabase &middot; MS SQL Server &middot; Entity Framework &middot; Docker Compose &middot; AES-256-GCM &middot; Argon2id &middot; Clean Architecture
-                    </p>
-                </div>
+                <article class="min-h-[210px] bg-tan dark:bg-[#3A332B] p-6 flex flex-col justify-between gap-6 border border-tandark/30 dark:border-tan/30">
+                    <div class="flex items-center justify-between gap-3">
+                        <p class="text-[10px] font-mono uppercase tracking-[0.2em] text-ink/70 dark:text-tanlight">03 / Trust</p>
+                        <i class="fas fa-shield-halved text-tandark dark:text-tan" aria-hidden="true"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display text-xl text-ink dark:text-canvas mb-3">Security &amp; Governance</h3>
+                        <p class="text-xs text-ink/75 dark:text-neutral-200 leading-relaxed font-mono">AES-256-GCM · Argon2id · POPIA · Clean Architecture</p>
+                    </div>
+                </article>
 
-                <div class="bg-stoneband dark:bg-[#2A2F2B] text-white p-7 space-y-4 border-t-2 border-tan/70">
-                    <p class="text-[11px] font-display uppercase tracking-[0.2em] text-tanlight">Frontend &amp; Analytics</p>
-                    <div class="h-[1px] bg-white/30 w-full"></div>
-                    <p class="text-xs sm:text-sm text-white/90 leading-relaxed font-mono">
-                        React (Vite / FSD) &middot; JavaScript (ES6+) &middot; Tailwind CSS &middot; LaTeX &middot; Google Analytics &middot; Excel Data Analysis &middot; A/B Testing &middot; Canva
-                    </p>
-                </div>
+                <article class="sm:col-span-2 min-h-[210px] bg-stoneband dark:bg-[#2A2F2B] text-white p-6 sm:p-7 flex flex-col sm:flex-row sm:items-end justify-between gap-6 border border-stoneband dark:border-neutral-700">
+                    <div class="sm:max-w-xs">
+                        <p class="text-[10px] font-mono uppercase tracking-[0.2em] text-tanlight">04 / Delivery</p>
+                        <h3 class="font-display text-xl mt-3 mb-2">Operations, Analytics &amp; Typesetting</h3>
+                        <p class="text-xs text-white/70 leading-relaxed">Turning operational needs and data into clear, measurable outcomes.</p>
+                    </div>
+                    <p class="text-xs sm:text-sm text-white/90 leading-relaxed font-mono sm:max-w-sm">LaTeX · Google Analytics · Excel Data Analysis · A/B Testing · Canva</p>
+                </article>
             </div>
         </section>
 
@@ -815,6 +798,7 @@
     "period": "2026",
     "location": "Johannesburg, South Africa",
     "cover": "assets/portals/assetpro/cover.jpg",
+    "coverFit": "contain",
     "doorBadgeLeft": "IT Assets",
     "doorBadgeRight": "Docker",
     "doorYear": "2026",
@@ -960,6 +944,7 @@
     "period": "2026",
     "location": "Johannesburg, South Africa",
     "cover": "assets/portals/uihd-branding/cover.jpg",
+    "coverFit": "contain",
     "doorBadgeLeft": "Branding",
     "doorBadgeRight": "Campaigns",
     "doorYear": "2026",
@@ -1044,6 +1029,7 @@
     "period": "2025 – 2026",
     "location": "Johannesburg, South Africa",
     "cover": "assets/portals/uj-academics/cover.jpg",
+    "coverFit": "contain",
     "doorBadgeLeft": "UJ ACSSE",
     "doorBadgeRight": "Community",
     "doorYear": "2025–26",
@@ -1172,6 +1158,9 @@
             const badgeClass = isSoftware
                 ? 'bg-tan text-ink font-semibold'
                 : 'bg-stoneband text-white font-semibold';
+            const coverFitClass = portal.coverFit === 'contain'
+                ? 'object-contain'
+                : 'object-cover';
 
             return `
                 <article class="bg-surface dark:bg-[#1E2220] border border-hairline dark:border-neutral-800 p-5 sm:p-6 flex flex-col justify-between gap-5 transition hover:border-tandark/70 dark:hover:border-tan/60">
@@ -1195,10 +1184,16 @@
                                     </div>
 
                                     <!-- Full-Color Cover Image -->
+                                    <div class="absolute inset-0 overflow-hidden" aria-hidden="true">
+                                        <img src="${escapeHtml(portal.cover)}"
+                                             alt=""
+                                             class="w-full h-full object-cover blur-xl scale-110"
+                                             onerror="this.parentElement.style.display='none';">
+                                    </div>
                                     <img src="${escapeHtml(portal.cover)}"
                                          alt="${escapeHtml(portal.title)} cover preview"
                                          loading="lazy"
-                                         class="absolute inset-0 w-full h-full object-cover z-10"
+                                         class="absolute inset-0 w-full h-full ${coverFitClass} z-10"
                                          onerror="this.style.display='none';">
 
                                     <!-- Bottom Enter Bar inside Opened Door -->
@@ -1247,7 +1242,7 @@
                     <div class="space-y-4 pt-3 border-t border-hairline/80 dark:border-neutral-800">
                         <div class="flex flex-wrap gap-1.5">${tagsHtml}</div>
                         <div class="flex items-center justify-between gap-3">
-                            <button type="button" data-peek-door="${escapeHtml(portal.id)}" class="text-[11px] font-mono uppercase tracking-[0.16em] text-neutral-500 dark:text-neutral-400 hover:text-ink dark:hover:text-white transition">
+                            <button type="button" data-peek-door="${escapeHtml(portal.id)}" aria-expanded="false" class="text-[11px] font-mono uppercase tracking-[0.16em] text-neutral-500 dark:text-neutral-400 hover:text-ink dark:hover:text-white transition">
                                 Peek Door
                             </button>
                             <a href="${href}" class="inline-flex items-center gap-2 px-4 py-2 bg-ink text-canvas dark:bg-tan dark:text-ink hover:bg-tandark hover:text-white text-[11px] font-display font-medium uppercase tracking-[0.16em] transition">
@@ -1266,14 +1261,23 @@
 
             portalGrid.innerHTML = filtered.map(renderPortalCard).join('');
 
-            // Wire Peek Door toggle (useful on touchscreens to swing door open before entering)
-            portalGrid.querySelectorAll('[data-peek-door]').forEach((btn) => {
-                btn.addEventListener('click', () => {
-                    const id = btn.dataset.peekDoor;
-                    const card = portalGrid.querySelector(`[data-portal-card="${id}"]`);
-                    if (!card) return;
-                    const isOpen = card.classList.toggle('is-open');
-                    btn.textContent = isOpen ? 'Close Door' : 'Peek Door';
+            portalGrid.querySelectorAll('[data-portal-card]').forEach((card) => {
+                const peekButton = card.closest('article').querySelector('[data-peek-door]');
+                const setDoorOpen = (isOpen) => {
+                    card.classList.toggle('is-open', isOpen);
+                    peekButton.textContent = isOpen ? 'Close Door' : 'Peek Door';
+                    peekButton.setAttribute('aria-expanded', String(isOpen));
+                };
+
+                card.querySelector('.portal-stage').addEventListener('click', (event) => {
+                    const touchInput = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+                    if (!touchInput || card.classList.contains('is-open')) return;
+                    event.preventDefault();
+                    setDoorOpen(true);
+                });
+
+                peekButton.addEventListener('click', () => {
+                    setDoorOpen(!card.classList.contains('is-open'));
                 });
             });
         }
