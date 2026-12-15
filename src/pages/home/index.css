@@ -1,0 +1,246 @@
+body {
+            background-color: #E3E6E2;
+            background-image: radial-gradient(ellipse at 100% 48%, rgba(200, 176, 144, 0.12) 0%, transparent 58%);
+            color: #151716;
+            transition: background-color 0.4s ease, color 0.4s ease;
+        }
+
+        html.dark body {
+            background-color: #111312;
+            background-image: radial-gradient(ellipse at 100% 48%, rgba(200, 176, 144, 0.08) 0%, transparent 58%);
+            color: #ECEEEB;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            pointer-events: none;
+            opacity: 0.04;
+            mix-blend-mode: multiply;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.5'/%3E%3C/svg%3E");
+            background-size: 180px 180px;
+        }
+
+        html.dark body::before {
+            opacity: 0.05;
+            mix-blend-mode: soft-light;
+        }
+
+        .gallery-frame {
+            background-color: #EEF0ED;
+            background-image: linear-gradient(270deg, rgba(200, 176, 144, 0.1) 0%, rgba(238, 240, 237, 0) 48%, rgba(121, 127, 122, 0.04) 100%);
+            border: 1px solid;
+            border-top-color: rgba(121, 127, 122, 0.24);
+            border-right-color: rgba(200, 176, 144, 0.72);
+            border-bottom-color: rgba(121, 127, 122, 0.24);
+            border-left-color: rgba(17, 19, 18, 0.32);
+            box-shadow: -18px 10px 38px -14px rgba(17, 19, 18, 0.22), inset -1px 0 0 rgba(200, 176, 144, 0.38);
+        }
+
+        .dark .gallery-frame {
+            background-color: #181B19;
+            background-image: linear-gradient(270deg, rgba(200, 176, 144, 0.08) 0%, rgba(24, 27, 25, 0) 48%, rgba(17, 19, 18, 0.18) 100%);
+            border-top-color: rgba(121, 127, 122, 0.24);
+            border-right-color: rgba(200, 176, 144, 0.54);
+            border-bottom-color: rgba(121, 127, 122, 0.24);
+            border-left-color: rgba(17, 19, 18, 0.95);
+            box-shadow: -18px 10px 38px -14px rgba(0, 0, 0, 0.62), inset -1px 0 0 rgba(200, 176, 144, 0.24);
+        }
+
+        /* Warm Tan Photo Mat (Full Color, Zero Grayscale) */
+        .tan-photo-mat {
+            background:
+                repeating-linear-gradient(45deg, rgba(238, 240, 237, 0.055) 0 1px, transparent 1px 4px),
+                repeating-linear-gradient(-45deg, rgba(17, 19, 18, 0.035) 0 1px, transparent 1px 4px),
+                linear-gradient(145deg, #D9C6AA 0%, #C5AC8B 55%, #B79B77 100%);
+            box-shadow: 0 18px 42px -18px rgba(92, 72, 46, 0.35);
+        }
+
+        .dark .tan-photo-mat {
+            background:
+                repeating-linear-gradient(45deg, rgba(238, 240, 237, 0.035) 0 1px, transparent 1px 4px),
+                repeating-linear-gradient(-45deg, rgba(17, 19, 18, 0.12) 0 1px, transparent 1px 4px),
+                linear-gradient(145deg, #8F7758 0%, #6F5B42 100%);
+            box-shadow: 0 18px 42px -18px rgba(0, 0, 0, 0.65);
+        }
+
+        .bg-stoneband {
+            background-image:
+                radial-gradient(ellipse at 100% 50%, rgba(200, 176, 144, 0.14), transparent 64%),
+                repeating-linear-gradient(135deg, rgba(238, 240, 237, 0.04) 0 1px, transparent 1px 6px);
+        }
+
+        .hero-photo {
+            transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .hero-photo:hover {
+            transform: scale(1.025);
+        }
+
+        /* 3D Double-Leaf Architectural Portal Doors */
+        .portal-stage {
+            perspective: 1400px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #171A18;
+            border: 1px solid #C8B090;
+        }
+
+        .dark .portal-stage {
+            border-color: #6F5B42;
+        }
+
+        .portal-chamber {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+            transform: scale(0.96);
+        }
+
+        .portal-card.is-open .portal-chamber {
+            transform: scale(1);
+        }
+
+        .portal-doors {
+            position: absolute;
+            inset: 0;
+            z-index: 20;
+            display: flex;
+            transform-style: preserve-3d;
+            pointer-events: none;
+        }
+
+        .portal-leaf {
+            position: relative;
+            width: 50%;
+            height: 100%;
+            background:
+                repeating-linear-gradient(90deg, rgba(238, 240, 237, 0.025) 0 1px, transparent 1px 3px),
+                linear-gradient(160deg, #252926 0%, #171A18 100%);
+            border-top: 3px solid #C8B090;
+            border-bottom: 3px solid #C8B090;
+            transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.85s ease;
+            backface-visibility: hidden;
+            overflow: hidden;
+        }
+
+        .portal-leaf::before {
+            content: '';
+            position: absolute;
+            inset: 12px;
+            border: 1px solid rgba(200, 176, 144, 0.32);
+            pointer-events: none;
+        }
+
+        .portal-leaf-left {
+            transform-origin: left center;
+            border-right: 1px solid rgba(200, 176, 144, 0.45);
+        }
+
+        .portal-leaf-right {
+            transform-origin: right center;
+            border-left: 1px solid rgba(200, 176, 144, 0.25);
+        }
+
+        .portal-card.is-open .portal-leaf-left {
+            transform: rotateY(-108deg);
+            box-shadow: 18px 0 36px rgba(0, 0, 0, 0.55);
+        }
+
+        .portal-card.is-open .portal-leaf-right {
+            transform: rotateY(108deg);
+            box-shadow: -18px 0 36px rgba(0, 0, 0, 0.55);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .portal-card:hover .portal-chamber {
+                transform: scale(1);
+            }
+            .portal-card:hover .portal-leaf-left {
+                transform: rotateY(-108deg);
+                box-shadow: 18px 0 36px rgba(0, 0, 0, 0.55);
+            }
+            .portal-card:hover .portal-leaf-right {
+                transform: rotateY(108deg);
+                box-shadow: -18px 0 36px rgba(0, 0, 0, 0.55);
+            }
+            .portal-card:hover .portal-center-seal {
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(0.85);
+            }
+        }
+
+        .portal-center-seal {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 25;
+            transition: opacity 0.35s ease, transform 0.35s ease;
+            pointer-events: none;
+        }
+
+        .portal-card.is-open .portal-center-seal {
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.85);
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -4px;
+            left: 0;
+            background-color: currentColor;
+            transition: width 0.25s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .dark-contact-texture {
+            background:
+                radial-gradient(circle at 22% 72%, rgba(200, 176, 144, 0.22) 0%, transparent 48%),
+                radial-gradient(circle at 75% 24%, rgba(121, 127, 122, 0.28) 0%, transparent 52%),
+                linear-gradient(145deg, #0D0F0E 0%, #1F2321 55%, #111312 100%);
+        }
+
+        ::-webkit-scrollbar {
+            width: 7px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #B3B8B4;
+            border-radius: 999px;
+        }
+
+        .dark ::-webkit-scrollbar-thumb {
+            background: #363C38;
+        }

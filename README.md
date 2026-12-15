@@ -18,9 +18,10 @@ Font Awesome (Icons)
 
 📂 Structure
 
-index.html: The main entry point containing the website structure, styles, and logic.
-
-resume.tex: The LaTeX source code for my CV.
+- `index.html` and `portal.html`: Static page entry points.
+- `src/shared/config/`: Shared Tailwind configuration.
+- `src/pages/home/` and `src/pages/portal/`: Page-specific styles and scripts.
+- `resume.tex`: LaTeX source for the CV.
 
 🔧 How to Run Locally
 
