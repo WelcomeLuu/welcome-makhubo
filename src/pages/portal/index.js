@@ -1,23 +1,4 @@
-const RICHMOND_GALLERY = [
-    { src: 'assets/portals/richmond-life/IMG-20240915-WA0050.jpg', date: '2024-09-15' },
-    { src: 'assets/portals/richmond-life/IMG-20240915-WA0079.jpg', date: '2024-09-15' },
-    { src: 'assets/portals/richmond-life/IMG-20241017-WA0089.jpg', date: '2024-10-17' },
-    { src: 'assets/portals/richmond-life/IMG-20250329-WA0050.jpg', date: '2025-03-29' },
-    { src: 'assets/portals/richmond-life/IMG-20250414-WA0064.jpg', date: '2025-04-14' },
-    { src: 'assets/portals/richmond-life/IMG-20250816-WA0035.jpg', date: '2025-08-16' },
-    { src: 'assets/portals/richmond-life/20250823_153712.jpg', date: '2025-08-23T15:37:12' },
-    { src: 'assets/portals/richmond-life/IMG-20250913-WA0080.jpg', date: '2025-09-13' },
-    { src: 'assets/portals/richmond-life/IMG-20251003-WA0052.jpg', date: '2025-10-03' },
-    { src: 'assets/portals/richmond-life/IMG-20251021-WA0184.jpg', date: '2025-10-21' },
-    { src: 'assets/portals/richmond-life/IMG-20260217-WA0061.jpg', date: '2026-02-17' },
-    { src: 'assets/portals/richmond-life/VID-20260307-WA0028.mp4', date: '2026-03-07' },
-    { src: 'assets/portals/richmond-life/IMG-20260320-WA0088.jpg', date: '2026-03-20' },
-    { src: 'assets/portals/richmond-life/IMG-20260407-WA0041.jpg', date: '2026-04-07' },
-    { src: 'assets/portals/richmond-life/IMG-20260520-WA0034.jpg', date: '2026-05-20' },
-    { src: 'assets/portals/richmond-life/IMG-20260716-WA0046.jpg', date: '2026-07-16' },
-    { src: 'assets/portals/richmond-life/IMG-20260831-WA0014.jpg', date: '2026-08-31' },
-    { src: 'assets/portals/richmond-life/IMG-20260911-WA0058.jpg', date: '2026-09-11' }
-];
+;
 
 const FALLBACK_PORTALS = {
   "science-bees": {
@@ -219,7 +200,80 @@ const FALLBACK_PORTALS = {
         "story": "Executed the 2026 student intake campaign and strengthened resident-to-management feedback loops across the residence."
       }
     ],
-    "gallery": RICHMOND_GALLERY
+    "gallery": [
+      {
+        "src": "assets/portals/richmond-life/IMG-20240915-WA0050.jpg",
+        "date": "2024-09-15"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20240915-WA0079.jpg",
+        "date": "2024-09-15"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20241017-WA0089.jpg",
+        "date": "2024-10-17"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20250329-WA0050.jpg",
+        "date": "2025-03-29"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20250414-WA0064.jpg",
+        "date": "2025-04-14"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20250816-WA0035.jpg",
+        "date": "2025-08-16"
+      },
+      {
+        "src": "assets/portals/richmond-life/20250823_153712.jpg",
+        "date": "2025-08-23"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20250913-WA0080.jpg",
+        "date": "2025-09-13"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20251003-WA0052.jpg",
+        "date": "2025-10-03"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20251021-WA0184.jpg",
+        "date": "2025-10-21"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260217-WA0061.jpg",
+        "date": "2026-02-17"
+      },
+      {
+        "src": "assets/portals/richmond-life/VID-20260307-WA0028.mp4",
+        "date": "2026-03-07"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260320-WA0088.jpg",
+        "date": "2026-03-20"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260407-WA0041.jpg",
+        "date": "2026-04-07"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260520-WA0034.jpg",
+        "date": "2026-05-20"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260716-WA0046.jpg",
+        "date": "2026-07-16"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260831-WA0014.jpg",
+        "date": "2026-08-31"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260911-WA0058.jpg",
+        "date": "2026-09-11"
+      }
+    ]
   },
   "uihd-branding": {
     "id": "uihd-branding",
@@ -230,7 +284,7 @@ const FALLBACK_PORTALS = {
     "title": "UIHD Branding",
     "subtitle": "Head of Marketing & Branding — Campaigns & Identity",
     "organization": "UIHD",
-    "role": "Head of Marketing & Branding",
+    "role": "Marketing & Branding Assistant",
     "period": "2026",
     "location": "Johannesburg, South Africa",
     "cover": "assets/portals/uihd-branding/cover.jpg",
@@ -257,14 +311,7 @@ const FALLBACK_PORTALS = {
         "title": "Brand Identity & Visual Positioning",
         "source": "UIHD · Brand Guidelines & Creative Assets",
         "image": "assets/portals/uihd-branding/01-2026-03-brand-system.jpg",
-        "story": "Standardized visual identity, typography, and digital templates so every external announcement maintained crisp brand consistency."
-      },
-      {
-        "date": "2026-06",
-        "title": "Digital Campaign Rollout & Performance Review",
-        "source": "UIHD · Social & Digital Campaign Archive",
-        "image": "assets/portals/uihd-branding/02-2026-06-campaign-rollout.jpg",
-        "story": "Managed campaign scheduling, creative asset delivery, and post-campaign analytics to sharpen targeting on subsequent pushes."
+        "story": "We visit schools to teach the fundamentals of setting goals and taking action toward achieving them, while providing career guidance and practical support to help learners kick-start their careers."
       }
     ]
   },
@@ -287,7 +334,7 @@ const FALLBACK_PORTALS = {
     "summary": "Managed end-to-end marketing project deliverables, tracking creative production milestones against business targets and keeping cross-functional timelines on schedule.",
     "stack": [
       "Project Management",
-      "KPI Tracking",
+      "Social Media Monitoring",
       "Marketing Operations",
       "Creative Coordination"
     ],
@@ -298,11 +345,25 @@ const FALLBACK_PORTALS = {
     ],
     "entries": [
       {
-        "date": "2026-04",
-        "title": "Campaign Delivery & Milestone Tracking",
-        "source": "Aesthetic Dosage · Project Operations & Launch Archive",
+        "date": "2026-05",
+        "title": "Hand Made stylish benies",
+        "source": "Aesthetic Dosage · Products Marketing Poster",
         "image": "assets/portals/aesthetic-dosage/01-2026-04-project-delivery.jpg",
-        "story": "Coordinated creative production timelines and marketing milestones, ensuring assets shipped cleanly against target launch windows."
+        "story": "Creating up to date posters for the latest products on sale."
+      },
+      {
+        "date": "2026-06",
+        "title": "Fathers Day Promo",
+        "source": "Aesthetic Dosage · Give to the man that shaped you",
+        "image": "assets/portals/aesthetic-dosage/02-2026-04-project-delivery.jpg",
+        "story": "AD ran a promo to for fathers day, so that all the loving and caring fathers can ge what they deserve at an affordable price."
+      },
+      {
+        "date": "2026-06",
+        "title": "Winter Beanie Drop Creative",
+        "source": "Aesthetic Dosage · Instagram Campaign",
+        "image": "assets/portals/aesthetic-dosage/02-2026-05-winter-drop.jpg",
+        "story": "Planned promotional visuals and order call-to-action assets for the winter knitwear release."
       }
     ]
   },
@@ -365,20 +426,6 @@ const FALLBACK_PORTALS = {
         "source": "Johannesburg Developer Community · Cloud & Engineering Events",
         "image": "assets/portals/uj-academics/01-2025-08-tech-conferences.jpg",
         "story": "Attended AWS Summit Johannesburg and DevFest Johannesburg to engage with cloud architecture, modern web tooling, and local engineering communities."
-      },
-      {
-        "date": "2026-03",
-        "title": "ACSSE Tutor Lab & UJ Community Engagement",
-        "source": "University of Johannesburg · ACSSE & Volunteer Programme",
-        "image": "assets/portals/uj-academics/02-2026-03-acsse-tutoring.jpg",
-        "story": "Guided first-year students through programming fundamentals, marked IFM1 practicals, and participated in the UJ Community Engagement Volunteer Programme and Arts Academy Music Group."
-      },
-      {
-        "date": "2026-06",
-        "title": "ITWeb Security Summit Hackathon",
-        "source": "ITWeb Security Summit · Johannesburg",
-        "image": "assets/portals/uj-academics/03-2026-06-itweb-hackathon.jpg",
-        "story": "Competed in the ITWeb Security Summit Hackathon, sharpening practical application security and defensive engineering habits later applied to Science Bees."
       }
     ]
   }
@@ -414,6 +461,7 @@ const FALLBACK_PORTALS = {
         // Lightbox State
         const lightbox = document.getElementById('lightbox');
         const lbImage = document.getElementById('lbImage');
+        const lbVideo = document.getElementById('lbVideo');
         const lbTitle = document.getElementById('lbTitle');
         const lbSource = document.getElementById('lbSource');
         const lbStory = document.getElementById('lbStory');
@@ -421,12 +469,29 @@ const FALLBACK_PORTALS = {
         let lightboxItems = [];
         let lightboxIndex = 0;
 
+        const getMediaPath = (item) => item.media || item.image || item.src || '';
+        const isVideoPath = (path) => /\.(mp4|webm|ogg)(?:$|[?#])/i.test(path);
+
         function showLightboxAt(index) {
             if (!lightboxItems.length) return;
             lightboxIndex = (index + lightboxItems.length) % lightboxItems.length;
             const item = lightboxItems[lightboxIndex];
-            lbImage.src = item.image;
-            lbImage.alt = item.title;
+            const mediaPath = getMediaPath(item);
+            if (isVideoPath(mediaPath)) {
+                lbImage.classList.add('hidden');
+                lbVideo.classList.remove('hidden');
+                lbVideo.setAttribute('aria-label', item.title);
+                lbVideo.src = mediaPath;
+                lbVideo.load();
+            } else {
+                lbVideo.pause();
+                lbVideo.removeAttribute('src');
+                lbVideo.load();
+                lbVideo.classList.add('hidden');
+                lbImage.classList.remove('hidden');
+                lbImage.src = mediaPath;
+                lbImage.alt = item.title;
+            }
             lbTitle.textContent = item.title;
             lbSource.textContent = `${item.date} · ${item.source}`;
             lbStory.textContent = item.story;
@@ -437,6 +502,9 @@ const FALLBACK_PORTALS = {
 
         function closeLightbox() {
             lightbox.classList.add('hidden');
+            lbVideo.pause();
+            lbVideo.removeAttribute('src');
+            lbVideo.load();
             document.body.style.overflow = '';
         }
 
@@ -507,6 +575,11 @@ const FALLBACK_PORTALS = {
             const entriesHtml = entries.map((entry, idx) => {
                 const stepNum = String(idx + 1).padStart(2, '0');
                 const reverse = idx % 2 === 1;
+                const mediaPath = getMediaPath(entry);
+                const isVideo = isVideoPath(mediaPath);
+                const entryMedia = isVideo
+                    ? `<video src="${escapeHtml(mediaPath)}" controls muted playsinline preload="metadata" aria-label="${escapeHtml(entry.title)}" data-entry-index="${idx}" class="entry-image relative z-10 w-full max-w-full h-full object-cover" onerror="this.dataset.missing='true'; this.style.display='none';"></video>`
+                    : `<img src="${escapeHtml(mediaPath)}" alt="${escapeHtml(entry.title)}" loading="lazy" data-entry-index="${idx}" class="entry-image relative z-10 w-full max-w-full h-full object-cover cursor-zoom-in" onerror="this.dataset.missing='true'; this.style.display='none';">`;
                 return `
                     <article class="gallery-frame min-w-0 rounded-[22px] overflow-hidden">
                         <div class="grid min-w-0 lg:grid-cols-12 items-stretch">
@@ -519,19 +592,14 @@ const FALLBACK_PORTALS = {
                                             <i class="fas fa-camera-retro text-2xl text-tan"></i>
                                             <p class="font-display text-sm text-white">${escapeHtml(entry.title)}</p>
                                             <p class="text-[11px] font-mono text-tanlight bg-black/40 px-3 py-1.5 border border-tan/30 break-all">
-                                                ${escapeHtml(entry.image)}
+                                                ${escapeHtml(mediaPath)}
                                             </p>
                                             <p class="text-[11px] text-neutral-400 max-w-xs">
-                                                Save your photo at the path above and refresh to display it here in full color.
+                                                Save your media at the path above and refresh to display it here in full color.
                                             </p>
                                         </div>
 
-                                        <img src="${escapeHtml(entry.image)}"
-                                             alt="${escapeHtml(entry.title)}"
-                                             loading="lazy"
-                                             data-entry-index="${idx}"
-                                             class="entry-image relative z-10 w-full max-w-full h-full object-cover cursor-zoom-in"
-                                             onerror="this.dataset.missing='true'; this.style.display='none';">
+                                        ${entryMedia}
                                     </div>
                                     <div class="pt-2.5 flex items-center justify-between gap-2 text-[10px] font-mono uppercase tracking-[0.12em] sm:tracking-[0.18em] text-ink/85 dark:text-tanlight">
                                         <span class="truncate"><i class="fas fa-map-pin mr-1.5"></i>${escapeHtml(entry.source)}</span>
@@ -562,7 +630,7 @@ const FALLBACK_PORTALS = {
                                 <div class="pt-4 border-t border-hairline dark:border-neutral-800 flex items-center justify-between">
                                     <span class="text-[10px] font-mono uppercase tracking-[0.12em] sm:tracking-[0.18em] text-neutral-500">${escapeHtml(portal.title)}</span>
                                     <button type="button" data-zoom-entry="${idx}" class="hidden text-[11px] font-mono uppercase tracking-[0.16em] text-tandark dark:text-tan hover:underline">
-                                        <i class="fas fa-expand mr-1"></i>View Full Image
+                                        <i class="fas fa-expand mr-1"></i>View Full ${isVideo ? 'Video' : 'Image'}
                                     </button>
                                 </div>
                             </div>
@@ -574,11 +642,13 @@ const FALLBACK_PORTALS = {
             const timelineItems = portal.id === 'richmond-life'
                 ? [
                     ...entries.map((entry) => ({
-                        src: entry.image,
+                        src: getMediaPath(entry),
                         date: entry.date,
                         title: entry.title
                     })),
-                    ...(Array.isArray(portal.gallery) ? portal.gallery : [])
+                    ...(Array.isArray(portal.gallery)
+                        ? portal.gallery.map((item) => ({ ...item, src: getMediaPath(item) }))
+                        : [])
                 ].sort((a, b) => Date.parse(a.date.length === 7 ? `${a.date}-01` : a.date) - Date.parse(b.date.length === 7 ? `${b.date}-01` : b.date))
                 : [];
 
@@ -712,14 +782,16 @@ const FALLBACK_PORTALS = {
                 </nav>
             `;
 
-            // Wire lightbox only for images that actually loaded
+            // Wire the lightbox only for media that loaded successfully.
             const loadedEntries = [];
-            root.querySelectorAll('img[data-entry-index]').forEach((img) => {
-                const entryIdx = Number(img.dataset.entryIndex);
+            root.querySelectorAll('[data-entry-index]').forEach((media) => {
+                const entryIdx = Number(media.dataset.entryIndex);
                 const zoomBtn = root.querySelector(`[data-zoom-entry="${entryIdx}"]`);
+                const isVideo = media instanceof HTMLVideoElement;
 
                 const activateZoom = () => {
-                    if (img.dataset.missing === 'true' || img.naturalWidth === 0) return;
+                    const isLoaded = isVideo ? media.readyState >= 1 : media.naturalWidth > 0;
+                    if (media.dataset.missing === 'true' || !isLoaded) return;
                     const lbPos = loadedEntries.length;
                     loadedEntries.push(entries[entryIdx]);
                     lightboxItems = loadedEntries;
@@ -727,13 +799,14 @@ const FALLBACK_PORTALS = {
                         zoomBtn.classList.remove('hidden');
                         zoomBtn.addEventListener('click', () => showLightboxAt(lbPos));
                     }
-                    img.addEventListener('click', () => showLightboxAt(lbPos));
+                    if (!isVideo) media.addEventListener('click', () => showLightboxAt(lbPos));
                 };
 
-                if (img.complete && img.naturalWidth > 0) {
+                const isLoaded = isVideo ? media.readyState >= 1 : media.complete && media.naturalWidth > 0;
+                if (isLoaded) {
                     activateZoom();
                 } else {
-                    img.addEventListener('load', activateZoom);
+                    media.addEventListener(isVideo ? 'loadedmetadata' : 'load', activateZoom, { once: true });
                 }
             });
 
@@ -756,13 +829,11 @@ const FALLBACK_PORTALS = {
                         const mediaIndex = (index + offset + timelineItems.length) % timelineItems.length;
                         const item = timelineItems[mediaIndex];
                         const isActive = position === 'active';
-                        const isVideo = /\.(mp4|webm|ogg)$/i.test(item.src);
+                            const isVideo = isVideoPath(item.src);
 
                         card.setAttribute('aria-hidden', String(!isActive));
                         card.innerHTML = isVideo
-                            ? `<video ${isActive ? 'controls' : ''} muted playsinline loop preload="metadata" aria-label="${escapeHtml(formatTimelineDate(item.date))}">
-                                   <source src="${escapeHtml(item.src)}" type="${item.src.toLowerCase().endsWith('.webm') ? 'video/webm' : item.src.toLowerCase().endsWith('.ogg') ? 'video/ogg' : 'video/mp4'}">
-                               </video>`
+                                ? `<video ${isActive ? 'controls' : ''} src="${escapeHtml(item.src)}" muted playsinline loop preload="metadata" aria-label="${escapeHtml(formatTimelineDate(item.date))}" class="w-full h-full object-cover"></video>`
                             : `<img src="${escapeHtml(item.src)}" alt="${isActive ? `Richmond Life photo, ${escapeHtml(formatTimelineDate(item.date))}` : ''}" decoding="async">`;
                     });
 

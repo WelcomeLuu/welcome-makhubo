@@ -199,6 +199,80 @@
         "image": "assets/portals/richmond-life/03-2026-02-intake-2026.jpg",
         "story": "Executed the 2026 student intake campaign and strengthened resident-to-management feedback loops across the residence."
       }
+    ],
+    "gallery": [
+      {
+        "src": "assets/portals/richmond-life/IMG-20240915-WA0050.jpg",
+        "date": "2024-09-15"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20240915-WA0079.jpg",
+        "date": "2024-09-15"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20241017-WA0089.jpg",
+        "date": "2024-10-17"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20250329-WA0050.jpg",
+        "date": "2025-03-29"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20250414-WA0064.jpg",
+        "date": "2025-04-14"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20250816-WA0035.jpg",
+        "date": "2025-08-16"
+      },
+      {
+        "src": "assets/portals/richmond-life/20250823_153712.jpg",
+        "date": "2025-08-23"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20250913-WA0080.jpg",
+        "date": "2025-09-13"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20251003-WA0052.jpg",
+        "date": "2025-10-03"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20251021-WA0184.jpg",
+        "date": "2025-10-21"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260217-WA0061.jpg",
+        "date": "2026-02-17"
+      },
+      {
+        "src": "assets/portals/richmond-life/VID-20260307-WA0028.mp4",
+        "date": "2026-03-07"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260320-WA0088.jpg",
+        "date": "2026-03-20"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260407-WA0041.jpg",
+        "date": "2026-04-07"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260520-WA0034.jpg",
+        "date": "2026-05-20"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260716-WA0046.jpg",
+        "date": "2026-07-16"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260831-WA0014.jpg",
+        "date": "2026-08-31"
+      },
+      {
+        "src": "assets/portals/richmond-life/IMG-20260911-WA0058.jpg",
+        "date": "2026-09-11"
+      }
     ]
   },
   "uihd-branding": {
@@ -210,7 +284,7 @@
     "title": "UIHD Branding",
     "subtitle": "Head of Marketing & Branding — Campaigns & Identity",
     "organization": "UIHD",
-    "role": "Head of Marketing & Branding",
+    "role": "Marketing & Branding Assistant",
     "period": "2026",
     "location": "Johannesburg, South Africa",
     "cover": "assets/portals/uihd-branding/cover.jpg",
@@ -237,14 +311,7 @@
         "title": "Brand Identity & Visual Positioning",
         "source": "UIHD · Brand Guidelines & Creative Assets",
         "image": "assets/portals/uihd-branding/01-2026-03-brand-system.jpg",
-        "story": "Standardized visual identity, typography, and digital templates so every external announcement maintained crisp brand consistency."
-      },
-      {
-        "date": "2026-06",
-        "title": "Digital Campaign Rollout & Performance Review",
-        "source": "UIHD · Social & Digital Campaign Archive",
-        "image": "assets/portals/uihd-branding/02-2026-06-campaign-rollout.jpg",
-        "story": "Managed campaign scheduling, creative asset delivery, and post-campaign analytics to sharpen targeting on subsequent pushes."
+        "story": "We visit schools to teach the fundamentals of setting goals and taking action toward achieving them, while providing career guidance and practical support to help learners kick-start their careers."
       }
     ]
   },
@@ -267,7 +334,7 @@
     "summary": "Managed end-to-end marketing project deliverables, tracking creative production milestones against business targets and keeping cross-functional timelines on schedule.",
     "stack": [
       "Project Management",
-      "KPI Tracking",
+      "Social Media Monitoring",
       "Marketing Operations",
       "Creative Coordination"
     ],
@@ -278,11 +345,25 @@
     ],
     "entries": [
       {
-        "date": "2026-04",
-        "title": "Campaign Delivery & Milestone Tracking",
-        "source": "Aesthetic Dosage · Project Operations & Launch Archive",
+        "date": "2026-05",
+        "title": "Hand Made stylish benies",
+        "source": "Aesthetic Dosage · Products Marketing Poster",
         "image": "assets/portals/aesthetic-dosage/01-2026-04-project-delivery.jpg",
-        "story": "Coordinated creative production timelines and marketing milestones, ensuring assets shipped cleanly against target launch windows."
+        "story": "Creating up to date posters for the latest products on sale."
+      },
+      {
+        "date": "2026-06",
+        "title": "Fathers Day Promo",
+        "source": "Aesthetic Dosage · Give to the man that shaped you",
+        "image": "assets/portals/aesthetic-dosage/02-2026-04-project-delivery.jpg",
+        "story": "AD ran a promo to for fathers day, so that all the loving and caring fathers can ge what they deserve at an affordable price."
+      },
+      {
+        "date": "2026-06",
+        "title": "Winter Beanie Drop Creative",
+        "source": "Aesthetic Dosage · Instagram Campaign",
+        "image": "assets/portals/aesthetic-dosage/02-2026-05-winter-drop.jpg",
+        "story": "Planned promotional visuals and order call-to-action assets for the winter knitwear release."
       }
     ]
   },
@@ -319,25 +400,32 @@
     ],
     "entries": [
       {
+        "date": "2024-04-10",
+        "title": "UJ Blockchain Certificate Presentation",
+        "source": "UJ Blockchain · University of Johannesburg",
+        "image": "assets/portals/uj-academics/IMG-20240410-WA0000.jpg",
+        "story": "Certificate presentation celebrating an achievement at the UJ Blockchain event."
+      },
+      {
+        "date": "2025-01-17",
+        "title": "Academic Assistant in the Classroom",
+        "source": "Previous School · Academic Support",
+        "image": "assets/portals/uj-academics/IMG-20250117-WA0017.jpg",
+        "story": "Supported students with classroom learning as an academic assistant at my previous school."
+      },
+      {
+        "date": "2025-01-17",
+        "title": "Supporting Students at My Previous School",
+        "source": "Previous School · Academic Assistant",
+        "image": "assets/portals/uj-academics/IMG-20250117-WA0021.jpg",
+        "story": "Returned to my previous school to support learners with their studies."
+      },
+      {
         "date": "2025-08",
         "title": "AWS Summit & DevFest Johannesburg",
         "source": "Johannesburg Developer Community · Cloud & Engineering Events",
         "image": "assets/portals/uj-academics/01-2025-08-tech-conferences.jpg",
         "story": "Attended AWS Summit Johannesburg and DevFest Johannesburg to engage with cloud architecture, modern web tooling, and local engineering communities."
-      },
-      {
-        "date": "2026-03",
-        "title": "ACSSE Tutor Lab & UJ Community Engagement",
-        "source": "University of Johannesburg · ACSSE & Volunteer Programme",
-        "image": "assets/portals/uj-academics/02-2026-03-acsse-tutoring.jpg",
-        "story": "Guided first-year students through programming fundamentals, marked IFM1 practicals, and participated in the UJ Community Engagement Volunteer Programme and Arts Academy Music Group."
-      },
-      {
-        "date": "2026-06",
-        "title": "ITWeb Security Summit Hackathon",
-        "source": "ITWeb Security Summit · Johannesburg",
-        "image": "assets/portals/uj-academics/03-2026-06-itweb-hackathon.jpg",
-        "story": "Competed in the ITWeb Security Summit Hackathon, sharpening practical application security and defensive engineering habits later applied to Science Bees."
       }
     ]
   }

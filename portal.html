@@ -53,10 +53,10 @@
                     <h3 id="lbTitle" class="font-display text-base sm:text-lg truncate"></h3>
                 </div>
                 <div class="flex items-center gap-2 shrink-0">
-                    <button id="lbPrev" type="button" class="w-9 h-9 border border-white/20 hover:border-tan text-white flex items-center justify-center transition" aria-label="Previous image">
+                    <button id="lbPrev" type="button" class="w-9 h-9 border border-white/20 hover:border-tan text-white flex items-center justify-center transition" aria-label="Previous media item">
                         <i class="fas fa-chevron-left text-xs"></i>
                     </button>
-                    <button id="lbNext" type="button" class="w-9 h-9 border border-white/20 hover:border-tan text-white flex items-center justify-center transition" aria-label="Next image">
+                    <button id="lbNext" type="button" class="w-9 h-9 border border-white/20 hover:border-tan text-white flex items-center justify-center transition" aria-label="Next media item">
                         <i class="fas fa-chevron-right text-xs"></i>
                     </button>
                     <button id="lbClose" type="button" class="w-9 h-9 border border-white/20 hover:border-tan text-white flex items-center justify-center transition" aria-label="Close lightbox">
@@ -66,6 +66,7 @@
             </div>
             <div class="bg-[#111312] p-4 sm:p-6 flex items-center justify-center min-h-[280px] max-h-[70vh] overflow-auto">
                 <img id="lbImage" src="" alt="" class="max-h-[62vh] w-auto rounded-[4px] border border-tan/30">
+                <video id="lbVideo" class="hidden w-full h-full max-h-[62vh] object-cover rounded-[4px] border border-tan/30" controls muted playsinline preload="metadata"></video>
             </div>
             <div class="px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-neutral-600 dark:text-neutral-300">
                 <p id="lbStory" class="leading-relaxed"></p>
