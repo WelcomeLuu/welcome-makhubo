@@ -1,7 +1,7 @@
 PORTAL IMAGES CHEAT SHEET
 =========================
 Drop your full-color .jpg / .png / .webp pictures into the matching folders below.
-All paths are case-sensitive on GitHub Pages (use lowercase filenames, no spaces).
+All paths are case-sensitive on GitHub Pages (match filenames exactly; avoid spaces).
 Keep images under ~400 KB (max width 1600px) and blur any private student/client info.
 
 1. Science Bees (assets/portals/science-bees/)
@@ -37,9 +37,17 @@ Keep images under ~400 KB (max width 1600px) and blur any private student/client
 
 7. UJ & Tech Community (assets/portals/uj-academics/)
    - cover.jpg
+   - IMG-20240410-WA0000.jpg
+   - IMG-20250117-WA0017.jpg
+   - IMG-20250117-WA0021.jpg
    - 01-2025-08-tech-conferences.jpg
    - 02-2026-03-acsse-tutoring.jpg
    - 03-2026-06-itweb-hackathon.jpg
 
 To add more history photos or update where a photo came from, edit data/portals.json
 and add another object inside that portal's "entries" array.
+
+Richmond Life's photo/video timeline uses the "gallery" array in data/portals.json.
+Add each file with its "src" path and timestamp in "date" (YYYY-MM-DD or
+YYYY-MM-DDTHH:mm:ss); the timeline sorts these chronologically. Image files and
+MP4 videos are supported.

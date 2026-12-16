@@ -1,3 +1,24 @@
+const RICHMOND_GALLERY = [
+    { src: 'assets/portals/richmond-life/IMG-20240915-WA0050.jpg', date: '2024-09-15' },
+    { src: 'assets/portals/richmond-life/IMG-20240915-WA0079.jpg', date: '2024-09-15' },
+    { src: 'assets/portals/richmond-life/IMG-20241017-WA0089.jpg', date: '2024-10-17' },
+    { src: 'assets/portals/richmond-life/IMG-20250329-WA0050.jpg', date: '2025-03-29' },
+    { src: 'assets/portals/richmond-life/IMG-20250414-WA0064.jpg', date: '2025-04-14' },
+    { src: 'assets/portals/richmond-life/IMG-20250816-WA0035.jpg', date: '2025-08-16' },
+    { src: 'assets/portals/richmond-life/20250823_153712.jpg', date: '2025-08-23T15:37:12' },
+    { src: 'assets/portals/richmond-life/IMG-20250913-WA0080.jpg', date: '2025-09-13' },
+    { src: 'assets/portals/richmond-life/IMG-20251003-WA0052.jpg', date: '2025-10-03' },
+    { src: 'assets/portals/richmond-life/IMG-20251021-WA0184.jpg', date: '2025-10-21' },
+    { src: 'assets/portals/richmond-life/IMG-20260217-WA0061.jpg', date: '2026-02-17' },
+    { src: 'assets/portals/richmond-life/VID-20260307-WA0028.mp4', date: '2026-03-07' },
+    { src: 'assets/portals/richmond-life/IMG-20260320-WA0088.jpg', date: '2026-03-20' },
+    { src: 'assets/portals/richmond-life/IMG-20260407-WA0041.jpg', date: '2026-04-07' },
+    { src: 'assets/portals/richmond-life/IMG-20260520-WA0034.jpg', date: '2026-05-20' },
+    { src: 'assets/portals/richmond-life/IMG-20260716-WA0046.jpg', date: '2026-07-16' },
+    { src: 'assets/portals/richmond-life/IMG-20260831-WA0014.jpg', date: '2026-08-31' },
+    { src: 'assets/portals/richmond-life/IMG-20260911-WA0058.jpg', date: '2026-09-11' }
+];
+
 const FALLBACK_PORTALS = {
   "science-bees": {
     "id": "science-bees",
@@ -197,7 +218,8 @@ const FALLBACK_PORTALS = {
         "image": "assets/portals/richmond-life/03-2026-02-intake-2026.jpg",
         "story": "Executed the 2026 student intake campaign and strengthened resident-to-management feedback loops across the residence."
       }
-    ]
+    ],
+    "gallery": RICHMOND_GALLERY
   },
   "uihd-branding": {
     "id": "uihd-branding",
@@ -316,6 +338,27 @@ const FALLBACK_PORTALS = {
       "Participated in ITWeb Security Summit Hackathon (2026), DevFest JHB (2025/26), and AWS Summit JHB (2025)"
     ],
     "entries": [
+      {
+        "date": "2024-04-10",
+        "title": "UJ Blockchain Certificate Presentation",
+        "source": "UJ Blockchain · University of Johannesburg",
+        "image": "assets/portals/uj-academics/IMG-20240410-WA0000.jpg",
+        "story": "Certificate presentation celebrating an achievement at the UJ Blockchain event."
+      },
+      {
+        "date": "2025-01-17",
+        "title": "Academic Assistant in the Classroom",
+        "source": "Previous School · Academic Support",
+        "image": "assets/portals/uj-academics/IMG-20250117-WA0017.jpg",
+        "story": "Supported students with classroom learning as an academic assistant at my previous school."
+      },
+      {
+        "date": "2025-01-17",
+        "title": "Supporting Students at My Previous School",
+        "source": "Previous School · Academic Assistant",
+        "image": "assets/portals/uj-academics/IMG-20250117-WA0021.jpg",
+        "story": "Returned to my previous school to support learners with their studies."
+      },
       {
         "date": "2025-08",
         "title": "AWS Summit & DevFest Johannesburg",
@@ -528,6 +571,66 @@ const FALLBACK_PORTALS = {
                 `;
             }).join('');
 
+            const timelineItems = portal.id === 'richmond-life'
+                ? [
+                    ...entries.map((entry) => ({
+                        src: entry.image,
+                        date: entry.date,
+                        title: entry.title
+                    })),
+                    ...(Array.isArray(portal.gallery) ? portal.gallery : [])
+                ].sort((a, b) => Date.parse(a.date.length === 7 ? `${a.date}-01` : a.date) - Date.parse(b.date.length === 7 ? `${b.date}-01` : b.date))
+                : [];
+
+            const formatTimelineDate = (date) => {
+                const normalizedDate = date.length === 7 ? `${date}-01` : date.slice(0, 10);
+                const formatOptions = date.length === 7
+                    ? { month: 'short', year: 'numeric' }
+                    : { day: '2-digit', month: 'short', year: 'numeric' };
+                const dateLabel = new Date(`${normalizedDate}T12:00:00`).toLocaleDateString('en-GB', formatOptions);
+                const time = date.match(/T(\d{2}):(\d{2})/);
+                return time ? `${dateLabel} · ${time[1]}:${time[2]}` : dateLabel;
+            };
+
+            const imageGalleryHtml = timelineItems.length
+                ? `
+                    <section class="space-y-6" aria-label="Richmond Life events participated in and executed">
+                        <div class="flex flex-wrap items-end justify-between gap-4 px-1">
+                            <div>
+                                <p class="text-[11px] font-display uppercase tracking-[0.14em] sm:tracking-[0.22em] text-tandark dark:text-tan">Richmond Life</p>
+                                <h2 class="font-display font-light text-2xl sm:text-4xl text-ink dark:text-canvas">Events Participated In &amp; Executed</h2>
+                            </div>
+                            <span class="text-xs font-mono uppercase tracking-[0.12em] sm:tracking-[0.18em] text-neutral-500">${timelineItems.length} Moments · 8 Dates Shown</span>
+                        </div>
+
+                        <div class="richmond-timeline-layout">
+                            <div class="richmond-timeline-stage">
+                                <div class="richmond-timeline-track" aria-label="Timeline media preview">
+                                    <div class="richmond-timeline-card is-side" data-timeline-card="previous" aria-hidden="true"></div>
+                                    <div class="richmond-timeline-card is-active" data-timeline-card="active"></div>
+                                    <div class="richmond-timeline-card is-side" data-timeline-card="next" aria-hidden="true"></div>
+                                </div>
+                                <div class="mt-3 flex items-center justify-between gap-3 text-[10px] sm:text-xs font-mono uppercase tracking-[0.12em] sm:tracking-[0.18em] text-neutral-500">
+                                    <time data-timeline-active-date></time>
+                                    <span data-timeline-active-count></span>
+                                </div>
+                            </div>
+
+                            <ol class="richmond-timeline-list" aria-label="Richmond Life timeline dates; scroll to see more">
+                                ${timelineItems.map((item, index) => `
+                                    <li>
+                                        <button type="button" class="richmond-timeline-step" data-timeline-step="${index}">
+                                            <time datetime="${escapeHtml(item.date.length === 7 ? `${item.date}-01` : item.date.slice(0, 10))}">${escapeHtml(formatTimelineDate(item.date))}</time>
+                                            <span class="text-[9px] font-mono text-neutral-400">${String(index + 1).padStart(2, '0')}</span>
+                                        </button>
+                                    </li>
+                                `).join('')}
+                            </ol>
+                        </div>
+                    </section>
+                `
+                : '';
+
             root.innerHTML = `
                 <!-- Editorial Blog Header -->
                 <section class="gallery-frame rounded-[24px] overflow-hidden">
@@ -583,6 +686,8 @@ const FALLBACK_PORTALS = {
                     <div class="space-y-8">${entriesHtml}</div>
                 </section>
 
+                ${imageGalleryHtml}
+
                 <!-- Prev / Next Portal Navigation -->
                 <nav class="gallery-frame rounded-[20px] p-5 sm:p-7 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4" aria-label="Adjacent portals">
                     <a href="portal.html?id=${encodeURIComponent(prevPortal.id)}" class="group flex items-center gap-3 p-3 border border-hairline dark:border-neutral-700 hover:border-tan transition">
@@ -631,6 +736,89 @@ const FALLBACK_PORTALS = {
                     img.addEventListener('load', activateZoom);
                 }
             });
+
+            if (timelineItems.length) {
+                const timelineCards = Array.from(root.querySelectorAll('[data-timeline-card]'));
+                const timelineSteps = Array.from(root.querySelectorAll('[data-timeline-step]'));
+                const timelineList = root.querySelector('.richmond-timeline-list');
+                const activeDate = root.querySelector('[data-timeline-active-date]');
+                const activeCount = root.querySelector('[data-timeline-active-count]');
+                let activeTimelineIndex = -1;
+                let timelineFrameQueued = false;
+
+                const renderTimeline = (index) => {
+                    if (index === activeTimelineIndex) return;
+                    activeTimelineIndex = index;
+
+                    timelineCards.forEach((card) => {
+                        const position = card.dataset.timelineCard;
+                        const offset = position === 'previous' ? -1 : position === 'next' ? 1 : 0;
+                        const mediaIndex = (index + offset + timelineItems.length) % timelineItems.length;
+                        const item = timelineItems[mediaIndex];
+                        const isActive = position === 'active';
+                        const isVideo = /\.(mp4|webm|ogg)$/i.test(item.src);
+
+                        card.setAttribute('aria-hidden', String(!isActive));
+                        card.innerHTML = isVideo
+                            ? `<video ${isActive ? 'controls' : ''} muted playsinline loop preload="metadata" aria-label="${escapeHtml(formatTimelineDate(item.date))}">
+                                   <source src="${escapeHtml(item.src)}" type="${item.src.toLowerCase().endsWith('.webm') ? 'video/webm' : item.src.toLowerCase().endsWith('.ogg') ? 'video/ogg' : 'video/mp4'}">
+                               </video>`
+                            : `<img src="${escapeHtml(item.src)}" alt="${isActive ? `Richmond Life photo, ${escapeHtml(formatTimelineDate(item.date))}` : ''}" decoding="async">`;
+                    });
+
+                    timelineSteps.forEach((step, stepIndex) => {
+                        const isCurrent = stepIndex === index;
+                        step.classList.toggle('is-active', isCurrent);
+                        if (isCurrent) {
+                            step.setAttribute('aria-current', 'date');
+                        } else {
+                            step.removeAttribute('aria-current');
+                        }
+                    });
+
+                    const currentItem = timelineItems[index];
+                    activeDate.dateTime = currentItem.date.length === 7 ? `${currentItem.date}-01` : currentItem.date.slice(0, 10);
+                    activeDate.textContent = formatTimelineDate(currentItem.date);
+                    activeCount.textContent = `${String(index + 1).padStart(2, '0')} / ${timelineItems.length}`;
+                };
+
+                const syncTimelineToScroll = () => {
+                    timelineFrameQueued = false;
+                    const listRect = timelineList.getBoundingClientRect();
+                    const firstStep = timelineSteps[0].getBoundingClientRect();
+                    const targetY = listRect.top + Math.min(listRect.height / 2, firstStep.height / 2);
+
+                    let nearestIndex = 0;
+                    let nearestDistance = Infinity;
+                    timelineSteps.forEach((step, index) => {
+                        const rect = step.getBoundingClientRect();
+                        if (rect.bottom <= listRect.top || rect.top >= listRect.bottom) return;
+                        const distance = Math.abs(rect.top + rect.height / 2 - targetY);
+                        if (distance < nearestDistance) {
+                            nearestIndex = index;
+                            nearestDistance = distance;
+                        }
+                    });
+
+                    renderTimeline(nearestIndex);
+                };
+
+                const scheduleTimelineSync = () => {
+                    if (timelineFrameQueued) return;
+                    timelineFrameQueued = true;
+                    window.requestAnimationFrame(syncTimelineToScroll);
+                };
+
+                timelineSteps.forEach((step) => {
+                    step.addEventListener('click', () => {
+                        renderTimeline(Number(step.dataset.timelineStep));
+                    });
+                });
+
+                timelineList.addEventListener('scroll', scheduleTimelineSync, { passive: true });
+                window.addEventListener('resize', scheduleTimelineSync);
+                scheduleTimelineSync();
+            }
         }
 
         initPortalPage();
